@@ -29,3 +29,11 @@ Certifications
 
 Google Project Management Professional\
 Google Business Intelligence Professional
+
+##Links
+
+[![linkedin](https://img.shields.io/badge/linkedin-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/darien-leleux/)
+
+##Contact
+
+Email: darienleleux1996@gmail.com
