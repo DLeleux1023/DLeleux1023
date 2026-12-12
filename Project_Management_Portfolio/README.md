@@ -8,6 +8,8 @@ This folder holds all my project management projects.
 
 ##Project Management Skills
 
+Project Management Life Cycle, Project Closure, Stakeholder Communications, Team Leadership, Quality Assessment, Project Management, Project Planning, Backlogs, Quality Assurance, Stakeholder Analysis, Team Management, Quality management, Project Scoping, Change Management, Scope management, Project Implementation, Agile Project Management, Project Risk Management
+
 ##Project Management Experience, Education, and Certifications
 
 Experience
